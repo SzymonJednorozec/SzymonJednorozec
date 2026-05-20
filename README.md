@@ -1,7 +1,5 @@
 # Hi there, I'm Jakub! 👋
 
-## 🤖 Passionate Developer | AI Enthusiast | Game Dev Explorer
-
 ### 🛠️ My Tech Stack
 
 **Languages & Frameworks**
